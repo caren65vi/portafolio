@@ -27,7 +27,7 @@ Queda en http://localhost:5173.
 
 Todo el contenido (proyectos, habilidades, experiencia y contacto) está al inicio de `src/App.jsx`. Cambia los datos ahí, haz commit y push: Vercel publica la nueva versión solo.
 
-La foto está en `img/formal.png`.
+La foto está en `img/caren.png`.
 
 ## Estructura
 
