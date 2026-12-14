@@ -2,6 +2,8 @@
 
 Portafolio personal como desarrolladora Full Stack (Java, Spring Boot, React). Hecho con **React + Vite** y publicado en **Vercel**.
 
+**Ver en línea:** https://caren-gomez-portafolio.vercel.app
+
 ## Proyectos que muestra
 
 | Proyecto | Tecnologías | Demo |
